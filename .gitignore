@@ -36,6 +36,9 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# local secrets (see app.json.example for the template)
+app.json
+
 # generated native folders
 /ios
 /android
